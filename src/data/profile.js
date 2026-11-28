@@ -42,7 +42,8 @@ export const experience = [
         points: [
           "Built isochrone-based automated dispatch with nearest-driver assignment, cutting average delivery time from over 60 minutes to 31.",
           "Partially automated billing and integrated the point-of-sale system for inventory tracking.",
-          "Built a customer order-tracking dashboard whose insights justified a wider delivery radius, growing weekly orders 40%.",
+          "Built a customer order-tracking dashboard whose insights justified a wider delivery radius, growing weekly orders 40% with negligible impact on delivery time.",
+          "Led the technical and operational relaunch of the delivery platform in a new state market (New Jersey), including landing its anchor customer.",
         ],
       },
     ],
@@ -70,8 +71,8 @@ export const experience = [
         title: "Hub Operations Manager",
         dates: "Nov 2020 – Apr 2022",
         points: [
-          "Managed processing of over 39 million parcels a year across two hubs, overseeing 400+ full-time and part-time employees and supervisors.",
-          "Cut peak-season missed diverts from 3% to about 1% by training front-line supervisors in loader dispatch, flow management and peak throughput.",
+          "Managed processing of over 39 million parcels a year across two hubs, overseeing 400+ full-time and part-time employees and supervisors; accountable for labor hours to plan and tracked cost per piece across both hubs.",
+          "During peak season 2020, cut missed diverts from 3% to about 1% by training front-line supervisors in loader dispatch, flow management and peak throughput.",
           "Improved labor relations and service delivery rates through process optimization.",
         ],
       },
@@ -83,7 +84,7 @@ export const experience = [
           "Served as the hub's subject matter expert for new operations technology and trained newly promoted full-time supervisors.",
           "Cut small sort missorts about 45% (best days reached 1 in 70,000) and moderately raised production through supervisor realignment, daily audits and employee self-correction.",
           "Covering a second area for two months, cut its misloads about 70% and raised production 18% (270 to 320 an hour).",
-          "Cut misloads 73% in seven months at a more automated small sort, working with automation engineers; promoted.",
+          "Cut misloads 73% (from about 1 in 800 to about 1 in 3,000) in seven months at a more automated small sort, working with automation engineers; promoted.",
         ],
       },
       {
@@ -91,7 +92,7 @@ export const experience = [
         dates: "Jan 2016 – Jan 2017",
         points: [
           "Co-led launch of a satellite operation offloading 5,000 irregular packages a day (70% of volume) from a full hub.",
-          "Led load capacity optimization for average savings of $1,800 a day; led cross-functional analysis of load distributions and routing.",
+          "Consolidated partially filled trailers passing through the hub to avoid extra trailer and driver runs, saving about $1,800 a day; led cross-functional analysis of load distributions and routing.",
         ],
       },
       {
@@ -155,7 +156,7 @@ export const community = [
 export const skills = [
   {
     group: "Leadership",
-    items: ["Operations Management", "P&L & Budgeting", "Strategic Planning", "Change Management", "Process Optimization", "Supply Chain Strategy"],
+    items: ["Operations Management", "Labor Budgets & Cost per Piece", "Strategic Planning", "Change Management", "Process Optimization", "Supply Chain Strategy"],
   },
   {
     group: "Data & AI",
@@ -167,7 +168,7 @@ export const skills = [
   },
   {
     group: "Platforms",
-    items: ["AWS", "Docker", "Firebase", "Auth0", "Git & GitHub", "Jira", "TMS / WMS"],
+    items: ["AWS", "Docker", "Firebase", "Auth0", "Git & GitHub", "Jira", "Trello", "TMS / WMS"],
   },
 ];
 

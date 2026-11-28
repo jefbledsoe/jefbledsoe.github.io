@@ -14,7 +14,7 @@ function HeaderImage() {
           <h1 className="hero-name">Jeff Bledsoe</h1>
           <p className="tagline">Operations · Technology · Civic&nbsp;Engagement</p>
           <p className="hero-sub">
-            Operations &amp; technology leader · Former Co-Founder &amp; CTO · Kelley MBA
+            Operations &amp; performance improvement leader · Technology &amp; process · Former Co-Founder &amp; CTO · Kelley MBA
             Candidate, 2027 · {contact.location}
           </p>
           <div className="hero-actions">
