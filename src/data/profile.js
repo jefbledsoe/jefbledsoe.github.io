@@ -43,7 +43,7 @@ export const experience = [
           "Built isochrone-based automated dispatch with nearest-driver assignment, cutting average delivery time from over 60 minutes to 31.",
           "Partially automated billing and integrated the point-of-sale system for inventory tracking.",
           "Built a customer order-tracking dashboard whose insights justified a wider delivery radius, growing weekly orders 40% with negligible impact on delivery time.",
-          "Led the technical and operational relaunch of the delivery platform in a new state market (New Jersey), including landing its anchor customer.",
+          "Built the integrations and funded key services that let the company relaunch in New Jersey and serve its anchor customer there.",
         ],
       },
     ],
