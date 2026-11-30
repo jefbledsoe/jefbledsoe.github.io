@@ -82,7 +82,7 @@ export const experience = [
         points: [
           "Grew a small sort's supervisor team from 7 to 11, promoting and training 9; led 60 employees across manual and automated sortation.",
           "Served as the hub's subject matter expert for new operations technology and trained newly promoted full-time supervisors.",
-          "Cut small sort missorts about 45% (best days reached 1 in 70,000) and moderately raised production through supervisor realignment, daily audits and employee self-correction.",
+          "Cut small sort misloads about 45% (best days reached 1 in 70,000) and moderately raised production through supervisor realignment, daily audits and employee self-correction.",
           "Covering a second area for two months, cut its misloads about 70% and raised production 18% (270 to 320 an hour).",
           "Moved to the Plainfield hub to take over its more automated small sort; cut misloads 73% (from about 1 in 800 to about 1 in 3,000) in seven months, working with automation engineers, and was promoted to outbound manager.",
         ],
