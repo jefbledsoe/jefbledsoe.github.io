@@ -10,7 +10,7 @@ export const contact = {
 export const stats = [
   { value: "10+", label: "years leading operations" },
   { value: "400+", label: "employees managed" },
-  { value: "39M", label: "parcels processed a year" },
+  { value: "200K+", label: "packages a day per hub" },
   { value: "48%", label: "faster deliveries at Priscotty" },
 ];
 
@@ -71,28 +71,30 @@ export const experience = [
         title: "Hub Operations Manager",
         dates: "Nov 2020 – Apr 2022",
         points: [
-          "Promoted to outbound manager at the Plainfield hub in 2020, then moved to the 81st Street hub in 2021 to lead its outbound operation; managed processing of over 39 million parcels a year across the two hubs, overseeing 400+ full-time and part-time employees and supervisors; accountable for labor hours to plan and tracked cost per piece.",
-          "As Plainfield's outbound manager during peak season 2020, cut missed diverts from 3% to about 1% by training front-line supervisors in loader dispatch, flow management and peak throughput.",
-          "Improved labor relations and service delivery rates through process optimization.",
+          "Outbound manager at Plainfield, then 81st Street: 400+ employees in three tiers, in hubs handling 200,000+ packages a day.",
+          "Owned cube utilization, production, safety and service, the drivers of cost per piece, on up to 1,300 labor hours a day.",
+          "Ran the entire 81st Street hub for six months while the inbound manager was on leave, leading 9 full-time supervisors.",
+          "Cut missed diverts from 3% to about 1% through peak 2020 by training front-line supervisors in loader dispatch and flow.",
         ],
       },
       {
         title: "Hub Operations Supervisor",
         dates: "Jan 2017 – Nov 2020",
         points: [
-          "Grew a small sort's supervisor team from 7 to 11, promoting and training 9; led 60 employees across manual and automated sortation.",
-          "Served as the hub's subject matter expert for new operations technology and trained newly promoted full-time supervisors.",
-          "Cut small sort misloads about 45% (best days reached 1 in 70,000) and moderately raised production through supervisor realignment, daily audits and employee self-correction.",
-          "Covering a second area for two months, cut its misloads about 70% and raised production 18% (270 to 320 an hour).",
-          "Moved to the Plainfield hub to take over its more automated small sort; cut misloads 73% (from about 1 in 800 to about 1 in 3,000) in seven months, working with automation engineers, and was promoted to outbound manager.",
+          "Small sorts at 81st Street (about 70,000 packages a day, 60–90 employees) and Plainfield (about 105,000 a day).",
+          "Cut Plainfield misloads 73% in seven months by fixing system faults with automation engineers; promoted to manager.",
+          "Cut 81st Street misloads about 45% (best days 1 in 70,000) through daily audits and employee self-correction.",
+          "Covered a second, 32-person area for two months; cut its misloads about 70% and raised production 18%.",
+          "Grew the supervisor team from 7 to 11, promoting and training 9.",
+          "Served as the hub's SME for new operations technology and trained newly promoted full-time supervisors.",
         ],
       },
       {
         title: "Industrial Engineering Supervisor",
         dates: "Jan 2016 – Jan 2017",
         points: [
-          "Co-led launch of a satellite operation offloading 5,000 irregular packages a day (70% of volume) from a full hub.",
-          "Consolidated partially filled trailers passing through the hub to avoid extra trailer and driver runs, saving about $1,800 a day; led cross-functional analysis of load distributions and routing.",
+          "Co-led the launch of a satellite operation that took 5,000 irregular packages a day (70% of volume) off a full hub.",
+          "Cut transportation cost about $1,800 a day by consolidating partially filled trailers.",
         ],
       },
       {
@@ -156,7 +158,7 @@ export const community = [
 export const skills = [
   {
     group: "Leadership",
-    items: ["Operations Management", "Labor Budgets & Cost per Piece", "Strategic Planning", "Change Management", "Process Optimization", "Supply Chain Strategy"],
+    items: ["Operations Management", "Labor-Hour Planning & Cost per Piece", "Multi-Level Team Leadership", "Strategic Planning", "Change Management", "Process Optimization", "Supply Chain Strategy"],
   },
   {
     group: "Data & AI",
