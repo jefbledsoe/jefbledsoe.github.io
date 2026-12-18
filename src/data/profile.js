@@ -128,6 +128,8 @@ export const education = [
     school: "Indiana University, Kelley School of Business",
     degree: "Master of Business Administration (MBA)",
     dates: "Expected 2027",
+    detail:
+      "Completed: Operations Management, Foundations of Business Analytics, Business Innovation and Disruptive Technology (GenAI and LLMs), Financial Management, Managing Accounting Information, Strategic Marketing; Kelley Generative AI certificates. Planned: Turnaround Management, Advanced Strategy, Power, Persuasion, Influence and Negotiation.",
     logo: require("../images/IUTridentTab.svg").default,
   },
   {
@@ -140,6 +142,8 @@ export const education = [
     school: "Indiana University East",
     degree: "Bachelor of Science, Business Administration",
     dates: "2022",
+    detail:
+      "Coursework in operations management, strategic management, human resources management, organizational behavior, statistics, accounting, economics and labor studies.",
     logo: require("../images/IndianaUniversityEastLogo.jpg"),
   },
 ];

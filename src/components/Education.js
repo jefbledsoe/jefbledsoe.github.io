@@ -15,6 +15,7 @@ function Education() {
                 <div className="mini-title">{e.degree}</div>
                 <div className="mini-sub">{e.school}</div>
                 <div className="role-dates mt-1">{e.dates}</div>
+                {e.detail && <p className="mini-sub mt-2">{e.detail}</p>}
               </div>
             </article>
           ))}
