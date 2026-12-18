@@ -129,7 +129,7 @@ export const education = [
     degree: "Master of Business Administration (MBA)",
     dates: "Expected 2027",
     detail:
-      "Completed: Operations Management, Foundations of Business Analytics, Business Innovation and Disruptive Technology (GenAI and LLMs), Financial Management, Managing Accounting Information, Strategic Marketing; Kelley Generative AI certificates. Planned: Turnaround Management, Advanced Strategy, Power, Persuasion, Influence and Negotiation.",
+      "Completed: Operations Management, Foundations of Business Analytics, Business Innovation and Disruptive Technology (GenAI and LLMs), Financial Management, Managing Accounting Information, Strategic Marketing; Indiana University AI Academy GenAI 101 certificates (2026). Planned: Turnaround Management, Advanced Strategy, Power, Persuasion, Influence and Negotiation.",
     logo: require("../images/IUTridentTab.svg").default,
   },
   {
